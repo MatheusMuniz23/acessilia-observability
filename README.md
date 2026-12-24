@@ -20,7 +20,7 @@ as variáveis necessárias e reinicie o painel. Este perfil não lê `.env` auto
 | Variável | Uso |
 | --- | --- |
 | `ACESSILIA_CORE_URL` | Origem do Core, por exemplo `https://core.example.org`, sem caminho |
-| `ACESSILIA_TOOLBOX_URL` | Origem da Toolbox, por exemplo `https://toolbox.example.org` |
+| `ACESSILIA_TOOLBOX_URL` | URL da Toolbox, por exemplo `https://toolbox.example.org` ou `https://example.org/toolbox` |
 | `ACESSILIA_OBSERVABILITY_TOKEN` | Credencial de leitura aceita pelo Core para estatísticas e histórico |
 
 Use apenas origens autorizadas. Para o Core com credencial, HTTPS é obrigatório
